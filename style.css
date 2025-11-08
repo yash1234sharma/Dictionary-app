@@ -1,0 +1,72 @@
+/* Body Styling */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+  }
+  
+  /* Main Container */
+  .container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 350px;
+  }
+  
+  /* Title */
+  .container h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #333;
+  }
+  
+  /* Input Box */
+  input {
+    width: 80%;
+    padding: 10px;
+    border: 2px solid #9face6;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+  }
+  
+  input:focus {
+    border-color: #74ebd5;
+    box-shadow: 0 0 8px rgba(116, 235, 213, 0.6);
+  }
+  
+  /* Button */
+  button {
+    background: #74ebd5;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background: #4ecdc4;
+  }
+  
+  /* Result Box */
+  .result {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #444;
+    text-align: left;
+    min-height: 40px;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+  }
+  
